@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>One Player Ping Pong</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-shell">
+      <div class="hud">
+        <div class="hud-item">Time: <span id="timeValue">0.0s</span></div>
+        <div class="hud-item">High Score: <span id="highScoreValue">0.0s</span></div>
+      </div>
+
+      <canvas id="gameCanvas" width="960" height="540" aria-label="Ping pong game canvas"></canvas>
+
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h1>Game Over</h1>
+          <p>You lasted <span id="finalTime">0.0s</span></p>
+          <p>Best run: <span id="bestTime">0.0s</span></p>
+          <button id="restartButton" type="button">Restart</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
